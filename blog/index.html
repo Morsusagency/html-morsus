@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="it-IT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Storie di Morsus - Blog | Morsus Agency</title>
+    <meta name="description" content="Blog Morsus Agency. Idee, visioni e strategie per chi non si accontenta delle briciole. Entriamo nel backstage della comunicazione.">
+    <style>
+        @font-face {
+            font-family: 'Arbotek Ultra';
+            src: url('../assets/fonts/ArbotekUltra.woff') format('woff');
+            font-weight: 900;
+            font-style: normal;
+            font-display: swap;
+        }
+        
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+    </style>
+</head>
+<body>
+    <section class="morsus-blog-wrapper theme-blog">
+        <div class="morsus-blog-container">
+            <aside class="morsus-sticky-sidebar">
+                <div class="sidebar-inner">
+                    <h1 class="morsus-main-title">storie di morsus</h1>
+                    <p class="morsus-label">blog</p>
+                    <div class="sidebar-intro">
+                        <p>idee, visioni e strategie per chi non si accontenta delle briciole. entriamo nel backstage della comunicazione per capire come dare un morso vero al mercato.</p>
+                    </div>
+                </div>
+            </aside>
+
+            <main class="morsus-post-stream">
+                <div class="morsus-grid">
+                    <a href="/comunichiamo-con-croccantezza/" class="morsus-card mini">
+                        <div class="card-image-box">
+                            <img src="https://morsusagency.it/wp-content/uploads/2025/11/law-showcase-profile.jpg" alt="post">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span>15 mag 2026</span>
+                                <span class="meta-sep">•</span>
+                                <span class="author-name">by morsus team</span>
+                            </div>
+                            <h2 class="card-title">storie di morsus blog</h2>
+                            <span class="card-btn">leggi</span>
+                        </div>
+                    </a>
+                    <article class="morsus-card mini">
+                        <div class="card-image-box">
+                            <img src="https://morsusagency.it/wp-content/uploads/2026/05/0dc4ae24-06ac-41d6-880a-a7d59ac81c75.webp" alt="post">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span>12 mag 2026</span>
+                                <span class="meta-sep">•</span>
+                                <span class="author-name">by morsus team</span>
+                            </div>
+                            <h2 class="card-title">hai fame di risultati?</h2>
+                            <a href="#" class="card-btn">leggi</a>
+                        </div>
+                    </article>
+                    <article class="morsus-card mini">
+                        <div class="card-image-box">
+                            <img src="https://morsusagency.it/wp-content/uploads/2026/05/4.jpg" alt="post">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span>10 mag 2026</span>
+                                <span class="meta-sep">•</span>
+                                <span class="author-name">by morsus team</span>
+                            </div>
+                            <h2 class="card-title">l'estetica del morso</h2>
+                            <a href="#" class="card-btn">leggi</a>
+                        </div>
+                    </article>
+                    <article class="morsus-card mini">
+                        <div class="card-image-box">
+                            <img src="https://morsusagency.it/wp-content/uploads/2025/11/law-showcase-profile.jpg" alt="post">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-meta">
+                                <span>05 mag 2026</span>
+                                <span class="meta-sep">•</span>
+                                <span class="author-name">by morsus team</span>
+                            </div>
+                            <h2 class="card-title">visione morsus</h2>
+                            <a href="#" class="card-btn">leggi</a>
+                        </div>
+                    </article>
+                </div>
+            </main>
+        </div>
+
+        <nav class="morsus-pagination-container">
+            <div class="morsus-pagination">
+                <a href="/blog/" class="page-num" aria-label="Pagina 1">1</a>
+                <a href="/blog/page/2/" class="page-num" aria-label="Pagina 2">2</a>
+                <a href="/blog/page/3/" class="page-num" aria-label="Pagina 3">3</a>
+                <a href="/blog/page/2/" class="page-arrow" aria-label="Pagina successiva">→</a>
+            </div>
+        </nav>
+
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                const currentPath = window.location.pathname;
+                const paginationLinks = document.querySelectorAll('.morsus-pagination .page-num');
+                paginationLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('href') === currentPath) link.classList.add('active');
+                });
+                if (currentPath === "/blog/" || currentPath === "/blog") paginationLinks[0].classList.add('active');
+            });
+        </script>
+    </section>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fff;
+        }
+
+        :root { 
+            --morsus-yellow: #efb254; 
+            --theme-color: var(--morsus-yellow); 
+        }
+
+        .theme-blog * { 
+            box-sizing: border-box; 
+            text-transform: lowercase !important; 
+        }
+
+        .theme-blog { 
+            width: 100%; 
+            position: relative; 
+        }
+
+        .morsus-blog-container { 
+            display: flex; 
+            width: 100%; 
+        }
+
+        /* Sidebar */
+        .morsus-sticky-sidebar { 
+            flex: 0 0 40%; 
+            height: 100vh; 
+            position: sticky; 
+            top: 0; 
+            display: flex; 
+            justify-content: center; 
+            align-items: center; 
+            padding: 40px; 
+            border-right: 1px solid #eee; 
+        }
+
+        .sidebar-inner { 
+            max-width: 400px; 
+            text-align: center; 
+        }
+
+        .morsus-main-title { 
+            font-family: 'Arbotek Ultra'; 
+            font-size: clamp(2.5rem, 5vw, 4.5rem); 
+            color: var(--theme-color); 
+            line-height: 0.9; 
+            margin: 0; 
+        }
+
+        .morsus-label { 
+            font-family: 'Montserrat'; 
+            letter-spacing: 10px; 
+            margin-top: 15px; 
+            font-weight: 600; 
+        }
+
+        .sidebar-intro { 
+            margin-top: 30px; 
+            padding-top: 25px; 
+            border-top: 1px solid #f2f2f2; 
+        }
+
+        .sidebar-intro p { 
+            font-family: 'Montserrat'; 
+            font-size: 1.05rem; 
+            line-height: 1.6; 
+            color: #333; 
+            margin: 0; 
+        }
+
+        /* Grid */
+        .morsus-post-stream { 
+            flex: 0 0 60%; 
+            padding: 80px 40px 150px 40px; 
+        }
+
+        .morsus-grid { 
+            display: grid; 
+            grid-template-columns: repeat(2, 1fr); 
+            gap: 25px; 
+        }
+
+        /* Card */
+        .morsus-card { 
+            background-color: var(--theme-color); 
+            transition: 0.4s ease; 
+            display: block; 
+            text-decoration: none; 
+        }
+
+        .morsus-card:hover { 
+            transform: translateY(-8px); 
+        }
+
+        .card-image-box { 
+            width: 100%; 
+            aspect-ratio: 1/1; 
+            overflow: hidden; 
+        }
+
+        .card-image-box img { 
+            width: 100%; 
+            height: 100%; 
+            object-fit: cover; 
+            transition: 0.6s ease; 
+        }
+
+        .morsus-card:hover .card-image-box img { 
+            transform: scale(1.05); 
+        }
+
+        .card-content { 
+            padding: 25px; 
+            color: #fff; 
+        }
+
+        .card-meta { 
+            font-family: 'Montserrat'; 
+            font-size: 0.85rem; 
+            margin-bottom: 12px; 
+            display: flex; 
+            align-items: center; 
+            gap: 8px; 
+            opacity: 0.9; 
+            font-weight: 500; 
+            color: #fff; 
+        }
+
+        .card-title { 
+            font-family: 'Arbotek Ultra'; 
+            font-size: 1.8rem; 
+            line-height: 1.1; 
+            margin: 0; 
+            color: #fff; 
+        }
+
+        .card-btn { 
+            display: inline-block; 
+            margin-top: 25px; 
+            color: #fff; 
+            text-decoration: none; 
+            font-family: 'Montserrat'; 
+            font-weight: 900; 
+            font-size: 0.9rem; 
+            border-bottom: 2px solid #fff; 
+            padding-bottom: 2px; 
+        }
+
+        /* Pagination */
+        .morsus-pagination-container { 
+            width: 100%; 
+            display: flex; 
+            justify-content: center; 
+            padding: 60px 0; 
+            background-color: #ffffff; 
+        }
+
+        .morsus-pagination { 
+            display: flex; 
+            align-items: center; 
+            gap: 20px; 
+        }
+
+        .page-num { 
+            font-family: 'Arbotek Ultra'; 
+            font-size: 1.5rem; 
+            color: var(--theme-color); 
+            text-decoration: none; 
+            min-width: 45px; 
+            min-height: 45px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            transition: 0.3s ease; 
+            touch-action: manipulation; 
+            cursor: pointer;
+        }
+
+        .page-num.active { 
+            background-color: var(--theme-color); 
+            color: #fff !important; 
+            border-radius: 50%; 
+        }
+
+        .page-arrow { 
+            font-size: 2rem; 
+            color: var(--theme-color); 
+            text-decoration: none; 
+            min-width: 45px; 
+            display: flex; 
+            justify-content: center; 
+            touch-action: manipulation; 
+            cursor: pointer;
+        }
+
+        @media (max-width: 1024px) {
+            .morsus-blog-container { 
+                flex-direction: column; 
+            }
+
+            .morsus-sticky-sidebar { 
+                flex: 0 0 100%; 
+                height: auto; 
+                position: relative; 
+                padding: 40px 20px; 
+                border: none; 
+                border-bottom: 1px solid #eee; 
+            }
+
+            .morsus-post-stream { 
+                flex: 0 0 100%; 
+                width: 100%; 
+                padding: 40px 20px; 
+            }
+        }
+
+        @media (max-width: 600px) {
+            .morsus-grid { 
+                grid-template-columns: 1fr; 
+                gap: 20px; 
+            }
+
+            .morsus-pagination { 
+                gap: 10px; 
+            }
+
+            .card-title { 
+                font-size: 1.5rem; 
+            }
+        }
+    </style>
+</body>
+</html>
